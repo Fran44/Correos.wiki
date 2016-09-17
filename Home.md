@@ -8,8 +8,11 @@
 
 **En esta imagen, vemos la opcion que nos deja escoger a quien se reenviaria el correo en caso de que este cumpla con las condiciones impuestas en el filtro:**
 
-![](https://www.google.es/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=0ahUKEwijvb_dzZbPAhWEiRoKHfeYDP8QjRwIBw&url=http%3A%2F%2Festacionarmex.com%2Fcomo-anadir-una-direccion-de-reenvio-en-gmail%2F&psig=AFQjCNF4anxBTYb86A68i-NkdTciCDFm7g&ust=1474208758286108)
+![](https://i.gyazo.com/40dcaca358da7a04daff6b63b4894afe.png)
 
+**Es algo sencillo, y que puede sernos de gran ayuda!**
+
+**Paginas Webs: https://support.office.com/es-es/article/Reenviar-mensajes-autom%C3%A1ticamente-a-otra-cuenta-de-correo-electr%C3%B3nico-9f124e4a-749e-4288-a266-2d009686b403**
 
 
 
