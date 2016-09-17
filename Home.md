@@ -6,6 +6,10 @@
 
 ![](https://i.gyazo.com/d355a1917cbd5877978ec2456d3141b1.png)
 
+**En esta imagen, vemos la opcion que nos deja escoger a quien se reenviaria el correo en caso de que este cumpla con las condiciones impuestas en el filtro:**
+
+![](https://www.google.es/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=0ahUKEwijvb_dzZbPAhWEiRoKHfeYDP8QjRwIBw&url=http%3A%2F%2Festacionarmex.com%2Fcomo-anadir-una-direccion-de-reenvio-en-gmail%2F&psig=AFQjCNF4anxBTYb86A68i-NkdTciCDFm7g&ust=1474208758286108)
+
 
 
 
